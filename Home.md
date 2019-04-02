@@ -4,6 +4,7 @@ This wiki will provide information regarding the research of the many topics stu
 
 **Quick Links**
 
--[Types of Colour Blindness](https://github.com/JamesGrigg/Visual-Condition-Simulator/wiki/Types-of-Colour-Blindness)
--[Types of Visual Conditions](https://github.com/JamesGrigg/Visual-Condition-Simulator/wiki/Types-of-Visual-Conditions)
--[Implementation](https://github.com/JamesGrigg/Visual-Condition-Simulator/wiki/Visual-Condition-Implementation)
+- [Types of Colour Blindness](https://github.com/JamesGrigg/Visual-Condition-Simulator/wiki/Types-of-Colour-Blindness)
+
+- [Types of Visual Conditions](https://github.com/JamesGrigg/Visual-Condition-Simulator/wiki/Types-of-Visual-Conditions)
+- [Implementation](https://github.com/JamesGrigg/Visual-Condition-Simulator/wiki/Visual-Condition-Implementation)
