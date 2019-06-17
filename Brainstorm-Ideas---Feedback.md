@@ -13,6 +13,7 @@
 ## Ideas after TEXpo:
 * More obvious HUD for users.
 * Implement a way for the host to view the user when in virtual space (Fix Instant Preview).
+* Implement a sandbox mode (as brainstormed at the top), as the kids often just wanted to play around with the scene in virtual space, rather than actually play the game.
 
 ## Ideas after OBHS:
 * Have bigger intro to each visual condition. Users said that they got too distracted with the game that they didn't rally look at what visual condition was being applied.
