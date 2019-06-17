@@ -6,4 +6,11 @@
 
 
 ## Ideas after TEXpo:
+* More obvious HUD for users.
+* Implement a way for the host to view the user when in virtual space (Fix Instant Preview).
+
+## Ideas after OBHS:
 * Have bigger intro to each visual condition. Users said that they got too distracted with the game that they didn't rally look at what visual condition was being applied.
+* Specific tasks for different visual conditions.
+* Make the game more random and less muscle memory.
+* X amount of levels per visual condition, probably 3 so that the game doesn't last too long, but is long enough to get a feel for the condition.
