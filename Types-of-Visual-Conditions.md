@@ -27,5 +27,8 @@
 - Similar to putting pressure onto one eye.
 
 **Starbursts/glare**
+- Sensitive to light.
+- Bright lights can cause blur and 'lens blur' type problems for the eye.
 
 **Colour vision**
+- Refer to Colour Blindness Section
