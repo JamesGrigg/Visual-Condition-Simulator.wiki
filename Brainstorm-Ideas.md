@@ -4,6 +4,11 @@
 * Pressured objectives to put into perspective of a "real world situation".
 * Tutorial.
 
+## Game Ideas:
+* Put object in the sink
+* Put object in a drawer
+* Put object into a cupboard
+
 
 ## Ideas after TEXpo:
 * More obvious HUD for users.
